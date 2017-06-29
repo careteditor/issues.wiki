@@ -2,20 +2,25 @@
 
 Caret is an easy to use but powerful markdown editor. The [homepage of Caret](https://caret.io/) may give you a quick introduction into its main features.
 
-This wiki target the *hidden features* and hints for the usage of Caret. 
+The initial aim of this wiki is to bring the many *hidden features* to light and provide a few hints to help you make the best use of Caret. 
 
 ## Features
 
- Many functions/features will reveal, if you read the the `File → Keyboard Shortcuts` carefully: 
- 
- 1. Be aware, that (currently) this replaces your edit file. 
- 2. Be aware, that changing the shortcuts is allowed, to align them to your needs.      
-Do not forget,
-     1. to create a backup before you make changes,
-     2. to save your changes,
-     3. to restart Caret, to get them activated.
-     
-More features/function are notified in the [feature list of the homepage](https://caret.io/features).  Please notify in ticket "[Produce Documentation](https://github.com/careteditor/caret/issues/411)", which function needs explanation. You are invited to add some by yourself.
+Reading the `keyboard-shortcuts.md` file (`File → Keyboard Shortcuts`) is a great way to learn about many of functions and features Caret provides. You can also read the [features page](https://caret.io/features) for the complete list. 
+
+> **Tip:** If there's a particular feature you're having a hard time wrapping your head around, just add a comment to the "[Produce Documentation](https://github.com/careteditor/caret/issues/411)" issue, and we'll do your best to add it to the wiki. If you know of a feature not yet documented, or have a great hint, then feel free to add it to the wiki too.
+
+## Keyboard Shortcuts
+
+Speaking of the `keyboard-shortcuts.md` file, you can edit this and change any existing shortcut to something that better suits your needs. Just a few tips before you do that though:
+
+1. Create a backup before making any changes;
+2. If you have Autosave turned on (`File → Autosave`), it would be best to disable it before changing anything in `keyboard-shortcuts.md`, or you could see some unexpected behaviour;
+3. When you're satisfied with your changes, save the file and restart Caret to activate the new Keyboard Shortcuts.
+
+_"I messed up and `keyboard-shortcuts.md` got all weird on me…"_
+
+Don't worry! If you want to start with a clean slate, quit Caret and then delete `keyboard-shortcuts.md` (safer yet, rename the file). Then open Caret and go to `File → Keyboard Shortcuts` to recreate `keyboard-shortcuts.md`.
 
 ### Selections
 
